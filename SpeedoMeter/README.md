@@ -9,7 +9,7 @@ A modern, highly customizable, and visually stunning Speedometer/Gauge control f
 Supports **.NET Framework 4.8**, **.NET 6.0**, and **.NET 8.0+**.
 
 ## 📸 Preview
-*(Upload your screenshot showing the two gauges here!)*
+![SpeedoMeter Demo](https://raw.githubusercontent.com/COxRIPMIZO/SpeedoMeter/master/Demo%20%26%20Images/ezgif-1fdaee3a5b4223b1.gif)
 
 ## ✨ Features
 - **Multi-Targeted:** Works flawlessly on both legacy .NET Framework and modern .NET 8.
