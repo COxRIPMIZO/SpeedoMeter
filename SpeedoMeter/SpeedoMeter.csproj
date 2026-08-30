@@ -11,6 +11,17 @@
     <!-- Disable these two features for .NET 4.8 to prevent conflicts -->
     <ImplicitUsings>enable</ImplicitUsings>
 
+
+    <!-- Specific NuGet Metadata for this Control -->
+    <PackageId>SpeedoMeter.WinForms</PackageId>
+    <Title>SpeedoMeter Gauge for WinForms</Title>
+    <Description>A modern, highly customizable Speedometer and Gauge control for Windows Forms (.NET Framework 4.8, .NET 6, and .NET 8).</Description>
+    <PackageTags>winforms;gauge;speedometer;dashboard;ui-control;csharp;.net;windows-forms;net8</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+
+    <!-- Auto-pack on Release build -->
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+
     <!-- Disable the nullable -->
     <Nullable>disable</Nullable>
     <PlatformTarget>AnyCPU</PlatformTarget>
@@ -44,10 +55,13 @@
 
   <!-- Special reference addition for .net framework 4.8-->
 
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+  
   <ItemGroup Condition="'$(TargetFramework)' == 'net48'">
     <reference Include="System.Windows.Forms"></reference>
     <reference Include="System.Drawing"></reference>
-    <None Include="README.md" Pack="true" PackagePath="\" />
   </ItemGroup>
   
 </Project>
