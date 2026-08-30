@@ -1,6 +1,6 @@
-namespace SpeedoMeter
+namespace SpeedoMeter.Client.net48
 {
-    partial class FrmDemo
+    partial class Form1
     {
         /// <summary>
         /// Required designer variable.
@@ -28,7 +28,7 @@ namespace SpeedoMeter
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmDemo));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             this.speedometerControl1 = new SpeedoMeter.SpeedometerControl();
             this.SuspendLayout();
             // 
@@ -64,7 +64,7 @@ namespace SpeedoMeter
             this.speedometerControl1.IndicatorTipWidthMultiplier = 0.05F;
             this.speedometerControl1.InnerShadowColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
             this.speedometerControl1.KiteTailSizeMultiplier = 0.1F;
-            this.speedometerControl1.Location = new System.Drawing.Point(324, 75);
+            this.speedometerControl1.Location = new System.Drawing.Point(181, 12);
             this.speedometerControl1.MajorTickColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(60)))), ((int)(((byte)(60)))), ((int)(((byte)(60)))));
             this.speedometerControl1.MajorTickLengthMultiplier = 0.09F;
             this.speedometerControl1.MajorTickStep = 50;
@@ -98,7 +98,7 @@ namespace SpeedoMeter
             this.speedometerControl1.OuterShadowColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
             this.speedometerControl1.ScaleStartAngle = 135F;
             this.speedometerControl1.ScaleSweepAngle = 270F;
-            this.speedometerControl1.Size = new System.Drawing.Size(340, 340);
+            this.speedometerControl1.Size = new System.Drawing.Size(441, 426);
             this.speedometerControl1.TabIndex = 0;
             this.speedometerControl1.TextShadowColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
             this.speedometerControl1.TickLabelColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(60)))), ((int)(((byte)(60)))), ((int)(((byte)(60)))));
@@ -126,14 +126,15 @@ namespace SpeedoMeter
             this.speedometerControl1.ZoneThicknessMultiplier = 0.02F;
             this.speedometerControl1.ZoneYellowColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(193)))), ((int)(((byte)(7)))));
             // 
-            // FrmDemo
+            // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1245, 768);
+            this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.speedometerControl1);
-            this.Name = "FrmDemo";
-            this.Text = "FrmDemo";
+            this.Name = "Form1";
+            this.Text = "NET 4.8";
+            this.Load += new System.EventHandler(this.Form1_Load);
             this.ResumeLayout(false);
 
         }
@@ -143,3 +144,4 @@ namespace SpeedoMeter
         private SpeedometerControl speedometerControl1;
     }
 }
+

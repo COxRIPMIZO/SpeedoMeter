@@ -4,10 +4,10 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{CA2B93E8-3722-49BE-A8FF-2BC84ED566B5}</ProjectGuid>
+    <ProjectGuid>{D74B9E88-91A0-44F7-AB1C-868B12AA7E5A}</ProjectGuid>
     <OutputType>WinExe</OutputType>
-    <RootNamespace>SpeedoMeter</RootNamespace>
-    <AssemblyName>SpeedoMeter</AssemblyName>
+    <RootNamespace>SpeedoMeter.Client.net48</RootNamespace>
+    <AssemblyName>SpeedoMeter.Client.net48</AssemblyName>
     <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
@@ -46,16 +46,16 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="FrmDemo.cs">
+    <Compile Include="Form1.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FrmDemo.Designer.cs">
-      <DependentUpon>FrmDemo.cs</DependentUpon>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <EmbeddedResource Include="FrmDemo.resx">
-      <DependentUpon>FrmDemo.cs</DependentUpon>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

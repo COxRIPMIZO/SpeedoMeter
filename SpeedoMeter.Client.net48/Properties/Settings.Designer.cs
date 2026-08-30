@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace SpeedoMeter.Properties
+namespace SpeedoMeter.Client.net48.Properties
 {
 
 

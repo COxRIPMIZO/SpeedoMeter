@@ -1,5 +1,6 @@
 using System;
 using System.ComponentModel;
+using System.Diagnostics;
 using System.Drawing;
 using System.Drawing.Drawing2D;
 using System.Windows.Forms;
@@ -18,6 +19,7 @@ namespace SpeedoMeter
         SimplePin, KiteTail
     }
 
+    [DebuggerStepThrough]
     public partial class SpeedometerControl : UserControl
     {
         #region --- Backing Fields for All Properties ---
