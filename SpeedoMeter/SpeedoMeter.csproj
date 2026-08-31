@@ -19,6 +19,8 @@
 <PackageTags>winforms;gauge;speedometer;dashboard;ui-control;csharp;.net;windows-forms;net8;net6;net48;net462</PackageTags>
 <PackageReadmeFile>README.md</PackageReadmeFile>
 
+    <PackageIcon>icon.png</PackageIcon>
+
     <!-- Auto-pack on Release build -->
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
 
@@ -53,9 +55,18 @@
     <DebugType>none</DebugType>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Remove="ToolBoxImage.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="ToolBoxImage.png" />
+  </ItemGroup>
+
   <!-- Special reference addition for .net framework 4.8-->
 
   <ItemGroup>
+    <None Include="icon.png" Pack="true" PackagePath="\" />
     <None Include="README.md" Pack="true" PackagePath="\" />
   </ItemGroup>
   

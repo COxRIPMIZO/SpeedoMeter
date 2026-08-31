@@ -41,6 +41,7 @@ namespace SpeedoMeter
 #if RELEASE
     [DebuggerStepThrough]
 #endif
+    [ToolboxBitmap(typeof(SpeedometerControl), "ToolBoxImage.png")]
     public partial class SpeedometerControl : UserControl
     {
         #region --- Backing Fields for All Properties ---

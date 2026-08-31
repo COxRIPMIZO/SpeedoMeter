@@ -3,9 +3,14 @@
     <!-- ========================================== -->
     <!-- VERSION CONTROL (Updates all projects)    -->
     <!-- ========================================== -->
-    <Version>1.0.0</Version>
-    <AssemblyVersion>1.0.0.0</AssemblyVersion>
-    <FileVersion>1.0.0.0</FileVersion>
+    <Version>1.1.0</Version>
+    <AssemblyVersion>1.1.0.0</AssemblyVersion>
+    <FileVersion>1.1.0.0</FileVersion>
+    <PackageReleaseNotes>
+      - Added multi-targeting support for .NET Framework 4.6.2 (net462).
+      - Reformatted codebase to standard Allman/C# conventions for improved maintainability.
+      - Updated NuGet package metadata and tags.
+    </PackageReleaseNotes>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
 
     <!-- ========================================== -->
