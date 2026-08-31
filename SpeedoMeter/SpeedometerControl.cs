@@ -38,7 +38,7 @@ namespace SpeedoMeter
         KiteTail
     }
 
-#if !RELEASE
+#if RELEASE
     [DebuggerStepThrough]
 #endif
     public partial class SpeedometerControl : UserControl

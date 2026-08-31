@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFrameworks>net48;net6.0-windows;net8.0-windows</TargetFrameworks>
+    <TargetFrameworks>net462;net48;net6.0-windows;net8.0-windows</TargetFrameworks>
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
 
@@ -12,12 +12,12 @@
     <ImplicitUsings>enable</ImplicitUsings>
 
 
-    <!-- Specific NuGet Metadata for this Control -->
-    <PackageId>SpeedoMeter.WinForms</PackageId>
-    <Title>SpeedoMeter Gauge for WinForms</Title>
-    <Description>A modern, highly customizable Speedometer and Gauge control for Windows Forms (.NET Framework 4.8, .NET 6, and .NET 8).</Description>
-    <PackageTags>winforms;gauge;speedometer;dashboard;ui-control;csharp;.net;windows-forms;net8</PackageTags>
-    <PackageReadmeFile>README.md</PackageReadmeFile>
+   <!-- Specific NuGet Metadata for this Control -->
+<PackageId>SpeedoMeter.WinForms</PackageId>
+<Title>SpeedoMeter Gauge for WinForms</Title>
+<Description>A modern, highly customizable Speedometer and Gauge control for Windows Forms. Supports .NET Framework 4.6.2+, .NET 6.0, and .NET 8.0.</Description>
+<PackageTags>winforms;gauge;speedometer;dashboard;ui-control;csharp;.net;windows-forms;net8;net6;net48;net462</PackageTags>
+<PackageReadmeFile>README.md</PackageReadmeFile>
 
     <!-- Auto-pack on Release build -->
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
